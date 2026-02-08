@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+}
+
+.bg {
+  min-height: 100vh;
+  background: linear-gradient(135deg,#ff5f9e,#ffc371);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 25px;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  box-shadow: 0 25px 40px rgba(0,0,0,0.2);
+  animation: fade 1s ease;
+}
+
+.hearts {
+  display: flex;
+  justify-content: space-around;
+  font-size: 40px;
+  margin-top: 20px;
+}
+
+.heart {
+  cursor: pointer;
+  animation: float 2s infinite ease-in-out;
+}
+
+#envelope {
+  font-size: 60px;
+  cursor: pointer;
+  animation: shake 2s infinite;
+}
+
+button {
+  margin-top: 20px;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 30px;
+  background: #ff5f9e;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+@keyframes float {
+  0%,100%{transform: translateY(0);}
+  50%{transform: translateY(-10px);}
+}
+
+@keyframes shake {
+  0%,100%{transform: rotate(0);}
+  25%{transform: rotate(3deg);}
+  75%{transform: rotate(-3deg);}
+}
+
+@keyframes fade {
+  from {opacity:0; transform: translateY(20px);}
+  to {opacity:1;}
+}
+
+@keyframes fall {
+  to {transform: translateY(110vh);}
+}
